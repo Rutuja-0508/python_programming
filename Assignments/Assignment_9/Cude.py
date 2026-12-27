@@ -11,7 +11,7 @@
 
 def Cube(No):
     Result = 0
-    Result = No * No * No
+    Result = No**3
     return Result
 
 
