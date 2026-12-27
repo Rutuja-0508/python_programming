@@ -11,7 +11,7 @@
 
 def Square(No):
     Result = 0
-    Result = No * No
+    Result = No**2
     return Result
 
 
