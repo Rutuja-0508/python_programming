@@ -12,13 +12,7 @@
 CheckLength = lambda Name: len(Name) > 5
 
 def main():
-    Size = int(input("Enter number of strings : "))
-
-    Data = []
-
-    for iCnt in range(Size):
-        Value = input("Enter String : ")
-        Data.append(Value)
+    Data = ["Python", "Java", "Programming", "C", "Marvellous"]
 
     Result = list(filter(CheckLength, Data))
 
