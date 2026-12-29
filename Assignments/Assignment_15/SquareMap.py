@@ -9,7 +9,7 @@
 #
 #######################################
 
-Square = lambda No: (No ** 2)
+Square = lambda No: No ** 2
 
 def main():
     Size = int(input("Enter number of elements : "))
